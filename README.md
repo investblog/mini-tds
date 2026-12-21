@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Archived.** mini-tds is no longer maintained. Its geo and device redirects now live in [clx](https://github.com/investblog/clx) ([clx.cx](https://clx.cx)): short links with rules by country, device and bot category, plus a visit counter, running in your own Cloudflare account.
+
 # mini-tds
 
 `mini-tds` is a Cloudflare Worker for geo/device-based redirects with a lightweight
